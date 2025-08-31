@@ -1,0 +1,775 @@
+/* Google Fonts - Poppins */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+/* Global Variables */
+:root {
+  /* Colours */
+  --main-white: #ffffff;
+  --main-grey: #f5f5f5;
+  --main-black: #131316;
+  --main-blue: #4891ff;
+  --main-blue-hover: #1570f9;
+  --main-light-blue: #daf4fe;
+  /* Font */
+  --main-font: Poppins;
+  --heading-font-size: 3.5rem;
+  --heading-smaller-font-size: 3rem;
+  --medium-font-size: 1rem;
+  --paragraph-font-size: 1.1rem;
+  /* Border */
+  /* border: 1px solid var */
+}
+
+/* Global Settings */
+*,
+*::after,
+*::before {
+  padding: 0;
+  margin: 0;
+  scroll-behavior: smooth;
+  box-sizing: border-box;
+  font-family: var(--main-font), "Segoe UI", sans-serif;
+}
+body {
+  background-color: var(--main-white);
+  line-height: var(--line-height);
+  letter-spacing: var(--letter-spacing);
+}
+a {
+  text-decoration: none;
+  color: inherit;
+  font-size: var(--medium-font-size);
+  font-weight: 500;
+  padding-bottom: 0.25rem;
+  cursor: pointer;
+}
+ul,
+li {
+  list-style: none;
+}
+button {
+  border: none;
+  outline: none;
+}
+h1,
+h2 {
+  color: inherit;
+  font-size: var(--heading-font-size);
+  font-weight: 600;
+}
+h3,
+h4 {
+  color: inherit;
+  font-size: var(--heading-smaller-font-size);
+  font-weight: 600;
+}
+h6,
+p {
+  color: inherit;
+  font-size: var(--paragraph-font-size);
+  font-weight: 400;
+}
+img {
+  max-width: 100%;
+  max-height: 100%;
+}
+ion-icon {
+  font-size: var(--paragraph-font-size);
+}
+hr {
+  margin-inline: auto;
+  border: none;
+  border-bottom: 1px solid rgb(95, 95, 95);
+  outline: none;
+}
+/* Reusable Utility Classes */
+/* Utility Button */
+.utility-btn {
+  background-color: var(--main-blue);
+  color: var(--main-white);
+  padding: 0.9rem 1.8rem;
+  border-radius: 10px;
+  transition: background-color 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+}
+.utility-btn:hover {
+  background-color: var(--main-blue-hover);
+}
+.utility-btn ion-icon {
+  font-size: 1.23rem;
+}
+/* Header Section */
+/* Nav Bar Section */
+.nav-bar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 6rem;
+}
+/* Logo Image */
+.logo-img {
+  display: flex;
+  flex-direction: row;
+  cursor: pointer;
+  max-width: 100%;
+  height: 2.4rem;
+  transition: transform 0.4s;
+}
+.logo-img:hover {
+  transform: scale(0.95);
+}
+/* Nav Links */
+.nav-links,
+.nav-links ul {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 3.8rem;
+  color: var(--main-black);
+}
+.nav-links ul a {
+  position: relative;
+}
+.nav-links ul a::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 3px;
+  background-color: #007bff;
+  transform: translateX(-50%);
+  transition: width 0.3s ease-out;
+}
+.nav-bar ul a:hover::before {
+  width: 100%;
+}
+/* Login Link */
+.log-in-link {
+  background-color: var(--main-grey);
+  padding: 0.8rem 1.35rem;
+  border-radius: 10px;
+  transition: background-color 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.log-in-link:hover {
+  background-color: var(--main-light-blue);
+}
+.log-in-link ion-icon {
+  font-size: 1.22rem;
+}
+/* Hero Section */
+.header-section {
+  width: 85.5%;
+  margin: auto;
+  margin-top: 3rem;
+  margin-bottom: 3.5rem;
+  height: auto;
+}
+/* Hero Main Container */
+.header-content {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 0.5fr;
+  grid-template-rows: 1fr;
+  gap: 1.2rem;
+  padding-top: 0.5rem;
+  height: 68dvh;
+}
+.header-content div {
+  gap: 1.2rem;
+}
+/* Hero Content Div 1 - Paragraph, Two Buttons (Get Started and Book A Demo) and Team Capodopera Image */
+.hero-section-1 {
+  display: grid;
+  grid-template-rows: 0.15fr 0.2fr 0.9fr;
+}
+.hero-btn-div {
+  display: flex;
+  padding: 0.1rem 0;
+  margin: 1rem 0;
+}
+.header-h1 span {
+  color: var(--main-blue);
+}
+/* Hero Content Div 1 Buttons (Get Started and Book A Demo) */
+.hero-btn-div a {
+  background-color: var(--main-blue);
+  color: var(--main-white);
+  padding: 0.9rem 1.8rem;
+  border-radius: 10px;
+  transition: background-color 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+}
+.hero-btn-div a:hover {
+  background-color: var(--main-blue-hover);
+}
+.hero-btn-div a:last-child {
+  background-color: var(--main-grey);
+  color: var(--main-black);
+}
+.hero-btn-div a:hover:last-child {
+  background-color: var(--main-light-blue);
+}
+.hero-btn-div ion-icon {
+  font-size: 1.23rem;
+}
+/* Hero Content Div 1 Team Capodopera Image */
+.hero-team {
+  padding: 1px;
+}
+/* Hero Content Div 2 - Growth Text and Chart Image */
+.hero-section-2 {
+  background-color: var(--main-black);
+  border-radius: 20px;
+  margin-top: 2rem;
+  padding: 4rem 2rem 1rem;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  color: var(--main-white);
+}
+/* Hero Content Div 2 Chart Images */
+.hero-flowlines {
+  position: absolute;
+  z-index: 10;
+  bottom: 20%;
+  left: -4rem;
+}
+.hero-growth-items {
+  position: absolute;
+  z-index: 11;
+  max-width: 100%;
+  height: 6rem;
+  left: 36%;
+  top: 29%;
+}
+/* Hero Content Div 3 - Image with Microphone and Team Call */
+.hero-section-3 {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+/* Hero Content Div 3 First Div - Image with Microphone */
+.hero-section-3 div:first-child {
+  border-radius: 20px;
+  display: flex;
+  align-items: end;
+  position: relative;
+}
+.hero-section-3 div:first-child ion-icon {
+  position: absolute;
+  z-index: 3;
+  right: 4.25rem;
+  bottom: 1.7rem;
+  background-color: var(--main-white);
+  transition: background-color 0.3s, transform 0.5s 0.4s;
+  padding: 0.45rem;
+  font-size: 1.65rem;
+  border-radius: 100%;
+  cursor: pointer;
+}
+.hero-section-3 div:first-child ion-icon:hover {
+  background-color: var(--main-light-blue);
+  transform: rotate(360deg);
+}
+/* Hero Content Div 3 Second Div - Team Call */
+.hero-section-3 div:last-child {
+  border-radius: 20px;
+  flex-basis: 50%;
+  background-color: var(--main-light-blue);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  text-align: center;
+}
+.hero-section-3 div:last-child p:first-child {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.hero-section-3 div:last-child p:nth-of-type(2) {
+  font-size: 0.7rem;
+  padding-inline: 1rem;
+}
+.hero-section-3 div:last-child p:nth-of-type(3) {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding-block: 0.25rem;
+}
+.hero-section-3 div:last-child a {
+  background-color: var(--main-blue);
+  color: var(--main-white);
+  padding: 0.4rem 3.5rem;
+  border-radius: 10px;
+  transition: background-color 0.3s;
+  font-size: 0.85rem;
+}
+.hero-section-3 div:last-child a:hover {
+  background-color: var(--main-blue-hover);
+}
+/* Second Section - Video Section & Testimonial Section */
+.second-section {
+  margin: auto;
+  padding-block: 4rem;
+  width: 100%;
+  background-color: var(--main-black);
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+}
+/* Video Section - Heading Text, Video and Get Started Button */
+.video-section {
+  padding-top: 2rem;
+  width: 70%;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  align-items: center;
+  justify-content: center;
+}
+/* Video Container Heading Text */
+.video-section h3 {
+  text-align: center;
+  color: var(--main-white);
+}
+.video-section h3 span {
+  text-decoration: underline;
+  color: var(--main-blue);
+}
+/* Video Div with Icon */
+.video-div {
+  height: 25rem;
+  width: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  background-image: url(./images/Desktop.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  animation: video-animation 30s ease-in-out infinite;
+  animation-play-state: paused;
+}
+.video-div.active {
+  animation-play-state: running;
+}
+@keyframes video-animation {
+  0% {
+    background-position: top;
+  }
+  50% {
+    background-position: bottom;
+  }
+  100% {
+    background-position: top;
+  }
+}
+.video-div ion-icon {
+  background-color: var(--main-white);
+  transition: background-color 0.3s, transform 0.5s 0.4s;
+  padding: 1.1rem;
+  font-size: 1.65rem;
+  border-radius: 100%;
+  cursor: pointer;
+  transform: scale(0.9);
+  animation-play-state: paused;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+.video-div ion-icon:hover {
+  background-color: var(--main-light-blue);
+  animation: btn-pulse 2s ease-in-out 0.4s infinite alternate;
+  animation-play-state: running;
+}
+@keyframes btn-pulse {
+  0% {
+    transform: scale(0.9);
+  }
+  50% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(0.9);
+  }
+}
+/* Second Container Divider */
+.second-section hr {
+  width: 90%;
+}
+/* Testimonial section */
+.testimonial-section {
+  width: 90%;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+/* Testimonial Heading Text */
+.testimonial-heading h3 {
+  color: var(--main-white);
+}
+.testimonial-heading h3 span {
+  color: var(--main-blue);
+  text-decoration: underline;
+}
+/* Testimonial Reviews */
+.testimonial-reviews {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+.testimonial-reviews div {
+  border-radius: 20px;
+  background-color: var(--main-white);
+  color: var(--main-black);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 3rem;
+  overflow: hidden;
+}
+.testimonial-reviews div p {
+  margin-bottom: 15px;
+}
+.testimonial-reviews div h5 {
+  font-size: 1.3rem;
+}
+.testimonial-reviews div:nth-of-type(1) {
+  height: 20rem;
+  max-height: auto;
+}
+.testimonial-reviews div:nth-of-type(2) {
+  height: 28rem;
+  max-height: auto;
+}
+.testimonial-reviews div:nth-of-type(3) {
+  height: 23rem;
+  max-height: 50rem;
+}
+/* Pricing Section - Pricing Heading and Pricing */
+.pricing-section {
+  width: 85.5%;
+  margin-inline: auto;
+  padding-block: 5rem;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+}
+/* Pricing Heading */
+.pricing-heading {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+/* Pricing Content */
+.pricing-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1.5rem;
+}
+/* Pricing Content Divs General Styling and First Div Style */
+.pricing-content div {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  align-items: left;
+  justify-content: start;
+  padding: 3rem 2.6rem;
+  background-color: var(--main-grey);
+  border-radius: 20px;
+  color: var(--main-black);
+  transition: background-color 0.6s;
+}
+.pricing-content div:hover {
+  background-color: var(--main-light-blue);
+}
+.pricing-content div h4 {
+  font-size: 2.4rem;
+}
+.pricing-content div h6 {
+  margin-top: -0.8rem;
+}
+.pricing-content div hr {
+  width: 100%;
+  border-color: #c7c7c7;
+}
+.pricing-content div p ion-icon {
+  font-size: 1.15rem;
+  font-weight: bold;
+  padding-right: 0.3rem;
+}
+.pricing-content div a {
+  margin-top: 0.5rem;
+  font-size: 1.05rem;
+}
+/* Pricing Content Second Div Styling */
+.pricing-content div:nth-child(2) {
+  background-color: var(--main-blue);
+  color: var(--main-white);
+}
+.pricing-content div:hover:nth-child(2) {
+  background-color: var(--main-blue-hover);
+}
+.pricing-content div:nth-child(2) a {
+  background-color: var(--main-white);
+  color: var(--main-black);
+}
+.pricing-content div:nth-child(2) a:hover {
+  background-color: var(--main-light-blue);
+}
+.pricing-content div:nth-child(2) hr {
+  border-color: var(--main-white);
+}
+/* Pricing Content Second Div Styling */
+.pricing-content div:nth-child(3) {
+  background-color: var(--main-black);
+  color: var(--main-white);
+}
+.pricing-content div:hover:nth-child(3) {
+  background-color: black;
+}
+/* Pricing Content Footer */
+.pricing-footer {
+  padding-top: 1rem;
+  text-align: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.pricing-footer a {
+  width: 10rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+.pricing-footer a:hover ion-icon {
+  transform: rotate(360deg);
+}
+.pricing-footer a ion-icon {
+  font-size: 1rem;
+  padding: 0.3rem;
+  border-radius: 100%;
+  background-color: var(--main-blue);
+  transition: transform 0.6s;
+}
+/* Section Divider - Pricing and Frequently Asked Questions */
+.section-divider-2 {
+  margin-inline: auto;
+  width: 80%;
+  border-color: #c7c7c7;
+}
+/* Frequently Asked Questions Section */
+.frequently-asked-section {
+  width: 85.5%;
+  margin-inline: auto;
+  padding-block: 5rem 2rem;
+  height: auto;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+/* Frequently Asked Heading */
+.frequently-asked-heading {
+  text-align: center;
+}
+/* Frequently Asked Button */
+.frequently-asked-options {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  background-color: var(--main-grey);
+  border-radius: 20px;
+  padding: 0.6rem 1rem;
+}
+.frequently-asked-button {
+  cursor: pointer;
+  padding: 0.9rem 2rem;
+  border-radius: 20px;
+  transition: 0.6s;
+}
+.frequently-asked-button.active {
+  color: var(--main-white);
+  background-color: var(--main-blue);
+}
+.frequently-asked-button:hover:not(.active) {
+  background-color: var(--main-light-blue);
+}
+/* Frequently Asked Questions - Accordion */
+.frequently-asked-questions {
+  margin: 2rem auto;
+  max-width: 85%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  overflow: hidden;
+}
+.accordion {
+  padding-block: 1rem;
+}
+/* Accordion head (The clickable part) */
+.accordion-head {
+  display: block;
+  padding: 1.5rem 1.5rem;
+  padding-right: 3rem;
+  background-color: var(--main-grey);
+  color: var(--main-black);
+  font-size: 1.1rem;
+  cursor: pointer;
+  position: relative;
+  transition: background-color 0.6s ease;
+}
+
+.accordion-head:hover {
+  background-color: var(--main-light-blue);
+}
+
+/* Add an Plus sign to the accordion head */
+.accordion-head::after {
+  content: "\002B"; /* Plus sign */
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  font-size: 1.2rem;
+  transform: translateY(-50%);
+  transition: transform 0.3s ease;
+}
+/* Rotate the Plus sign and transition to Minus sign when the accordion is active */
+.accordion-head.active::after {
+  content: "\2212"; /* Minus sign */
+  transform: translateY(-50%) rotate(180deg);
+}
+/* Accordion content */
+.accodion-content {
+  padding: 0 1.5rem;
+  padding-block: 0;
+  max-height: 0; /* Initially hide the content */
+  border-bottom: 1px solid var(--main-grey);
+  overflow: hidden;
+  transition: max-height 0.3s ease-in-out, padding 0.3s ease-in-out,
+    border-bottom 0.4s;
+}
+/* When the Accordion is active */
+.accordion-head.active + .accodion-content {
+  max-height: 100%;
+  padding: 1.5rem 1.5rem;
+  border-bottom: 1px solid var(--main-black);
+}
+/* Footer Section */
+.footer-section {
+  width: 100%;
+  margin: auto;
+  padding: 5rem 3.5rem;
+  padding-bottom: 3rem;
+  height: auto;
+  background-color: var(--main-black);
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+/* Footer Section Logo */
+.footer-section img {
+  cursor: pointer;
+  max-width: 100%;
+  height: 2.4rem;
+  transition: transform 0.4s;
+}
+.footer-section img:hover {
+  transform: scale(0.95);
+}
+/* Footer Content */
+.footer-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  grid-template-rows: auto;
+  margin-bottom: 0.2rem;
+}
+.footer-content div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+/* Footer Content - Subscribe and Icons */
+.subscribe-box {
+  background-color: var(--main-grey);
+  border-radius: 20px;
+  padding: 1.8rem 2rem;
+  margin-bottom: 2rem;
+  margin-right: 5rem;
+}
+.subscribe-box h6 {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #292929;
+  padding-bottom: 0.2rem;
+}
+.subscribe-box p {
+  font-size: 1.05rem;
+  padding-bottom: 0.7rem;
+  color: #292929;
+}
+.subscribe-box form {
+  display: flex;
+  gap: 0.5rem;
+}
+.subscribe-box form input {
+  border-radius: 5px;
+  border: 1px solid #c7c7c7;
+  padding: 0.5rem;
+  font-size: 0.95rem;
+}
+.subscribe-box form button {
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.footer-subscribe span {
+  display: flex;
+  gap: 1rem;
+}
+.footer-subscribe span ion-icon {
+  font-size: 1.35rem;
+  color: var(--main-grey);
+  transition: 0.6s ease-out;
+}
+.footer-subscribe span a:hover ion-icon {
+  color: var(--main-blue);
+  transform: scale(0.95);
+}
+/* Footer Content - Links */
+.footer-contact h6 {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--main-grey);
+}
+.footer-contact a {
+  font-size: 1.05rem;
+  padding-top: 0.1rem;
+  padding-bottom: 0.15rem;
+  color: #c7c7c7;
+  font-weight: 400;
+}
+/* Footer Section Copyright */
+.copyright {
+  color: var(--main-white);
+}
